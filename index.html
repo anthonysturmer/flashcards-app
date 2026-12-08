@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flash Cards</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+
+</head>
+<body>
+
+    <div class="container min-vh-100 d-flex flex-column justify-content-center align-items-center py-4">
+        
+        <div class="indice-total">
+            <p id="indice"></p>/<p id="flashcard-total"></p>
+        </div>
+     
+     <div class="card text-center" id="flashcard">
+
+        <div class="card-body py-5">
+            <p class="text-muted" id="idioma">Français</p>
+            <h2 class="card-title" id="palavra">Apreendre</h2>
+            <p class="card-text">Clique aqui para virar</p>
+        </div>
+
+    </div>
+
+        <div class="d-flex justify-content-center gap-2 mt-3">
+
+            <button class="btn btn-primary" id="anterior" disabled>Anterior</button>
+            
+            <button class="btn btn-primary" id="proximo" disabled>Próximo</button>
+
+        </div>
+
+    </div>
+
+
+    <button
+    id="install-app-button"
+    class="collapse"
+    onclick="installApp()">
+    Instalar app
+    </button>
+    
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
